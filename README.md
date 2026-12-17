@@ -1,12 +1,39 @@
-# Hi, I'm Shawn 👋
+<h1 align="center">hey, i'm Shawn 👋</h1>
 
-I'm a software and web developer from Las Piñas, Philippines, studying IT at the Polytechnic University of the Philippines. I build web apps and custom systems that make a business's work easier. I like to keep it clean, concise and simple.
+<p align="center">
+  <b>I build web apps and custom systems that make a business's work easier.</b><br>
+  Clean. Concise. Simple.
+</p>
 
-**Highlights**
-- 🥈 Silver, CALICO 2026 (international programming contest)
-- 🏆 Champion, application category, STI College Las Piñas Expo '26
-- 🛠️ Built Mindware, Talumen and Clearview
+<p align="center">
+  📍 Las Piñas, Philippines &nbsp;·&nbsp; 🎓 IT @ Polytechnic University of the Philippines
+</p>
 
-**I work with:** TypeScript · React · Next.js · Tailwind CSS · Supabase · .NET · Python · Java · C++
+---
 
-🌐 [shawnlsp.com](https://shawnlsp.com)
+### 🏆 The good stuff
+
+| | |
+|---|---|
+| 🥈 | **Silver**, CALICO 2026, an international programming contest |
+| 🥇 | **Champion**, application category, STI College Las Piñas Expo '26 |
+| 🛠️ | Built **Mindware**, **Talumen** and **Clearview** |
+
+---
+
+### ⚡ What I build with
+
+```ts
+const shawn = {
+  frontend: ["TypeScript", "React", "Next.js", "Tailwind CSS"],
+  backend:  ["Supabase", ".NET", "Python"],
+  alsoKnows: ["Java", "C++"],
+  vibe: "keep it simple",
+};
+```
+
+---
+
+### 🔗 Say hi
+
+🌐 **[shawnlsp.com](https://shawnlsp.com)**
