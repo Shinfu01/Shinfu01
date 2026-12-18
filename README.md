@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  📍 Las Piñas, Philippines &nbsp;·&nbsp; 🎓 IT @ Polytechnic University of the Philippines
+  📍 Philippines &nbsp;·&nbsp; 🎓 IT @ Polytechnic University of the Philippines
 </p>
 
 ---
