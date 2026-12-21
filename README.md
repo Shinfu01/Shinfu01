@@ -22,16 +22,6 @@
 
 ---
 
-### 🏆 The good stuff
-
-| | |
-|---|---|
-| 🥈 | **Silver**, CALICO 2026, an international programming contest |
-| 🥇 | **Champion**, application category, STI College Las Piñas Expo '26 |
-| 🛠️ | Built **Mindware**, **Talumen** and **Clearview** |
-
----
-
 ### ⚡ What I build with
 
 ```ts
