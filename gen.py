@@ -107,7 +107,7 @@ def graph(days):
     x0, x1, y0, y1 = 56, 772, 250, 80
     xs = lambda i: x0 + (x1 - x0) * i / max(1, len(days) - 1)
     ys = lambda v: y0 - (y0 - y1) * v / top
-    body = text(24, 34, f"contributions in {year}", INK, 18) + text(24, 58, f"{total:,} so far, updates itself", MUTED, 12)
+    body = text(24, 34, "contributions", INK, 18) + text(24, 58, f"{total:,} so far, updates itself", MUTED, 12)
     for k in range(5):
         v = top * k // 4
         body += f'<path d="M{x0} {ys(v):.1f}H{x1}" stroke="{EDGE}"/>' + text(20, ys(v) + 4, f"{v:>3}", MUTED, 11)
@@ -124,7 +124,7 @@ def graph(days):
         body += (f'<circle cx="{xs(i):.1f}" cy="{ys(peak):.1f}" r="4" fill="{BLUE}" stroke="{BG}" stroke-width="2"/>'
                  + text(x1 - len(label) * CW * 12 / 14, 58, label, MUTED, 12))
     css = ".line{stroke-dasharray:1;animation:draw 2.5s ease-out both}@keyframes draw{from{stroke-dashoffset:1}}"
-    return svg(800, 290, f"Line graph of daily GitHub contributions in {year}, {total} in total", body, css)
+    return svg(800, 290, f"Line graph of daily GitHub contributions, {total} in total", body, css)
 
 
 def fetch():
